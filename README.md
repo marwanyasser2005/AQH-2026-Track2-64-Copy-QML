@@ -715,6 +715,14 @@ This is a deliberate evidence-based decision.
 
 ---
 
+## Related Paper
+
+The M2 and QRNN circuits in this repository are studied further in *Measurement Replacement Beyond Zero Angles in Quantum Phase Recognition*, accepted for presentation at MASTER 2027. The code for that paper is in a separate repository: [MASTER2027-Measurement-Replacement-QPR](https://github.com/marwanyasser2005/MASTER2027-Measurement-Replacement-QPR).
+
+The paper uses different data and system sizes, so its results are not the hackathon results reported here.
+
+---
+
 ## Final Takeaway
 
 The central question is not:
